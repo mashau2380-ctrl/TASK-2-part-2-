@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Calculator</title>
+
+
+<style>
+body { font-family: Arial; margin:0; }
+header { background: green; color:white; display:flex; align-items:center; padding:10px; }
+.logo { width:100px; margin-right:10px; }
+nav { background: orange; padding:10px; text-align:center; }
+nav a { color:white; margin:10px; text-decoration:none; }
+.container { padding:20px; }
+button { background: orange; color:white; padding:10px; border:none; margin:5px; }
+</style>
+</head>
+
+
+<body>
+
+<header>
+<img src="logo.png" class="logo">
+<h1>Empowering the Nation</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<a href="calculator.html">Calculator</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+
+<h2>Fee Calculator</h2>
+
+<input type="checkbox" value="1500"> First Aid<br>
+<input type="checkbox" value="1500"> Sewing<br>
+<input type="checkbox" value="1500"> Landscaping<br>
+<input type="checkbox" value="1500"> Life Skills<br>
+<input type="checkbox" value="750"> Child Minding<br>
+<input type="checkbox" value="750"> Cooking<br>
+<input type="checkbox" value="750"> Garden Maintenance<br>
+
+<br><br>
+
+<button onclick="calc()">Calculate</button>
+
+<p id="out"></p>
+
+</div>
+
+<script>
+function calc(){
+let items = document.querySelectorAll("input:checked");
+let total = 0;
+items.forEach(i => total += parseInt(i.value));
+
+let count = items.length;
+let discountRate = 0;
+
+if(count==2) discountRate=0.05;
+else if(count==3) discountRate=0.10;
+else if(count>=4) discountRate=0.15;
+
+let discount = total * discountRate;
+let subtotal = total - discount;
+let vat = subtotal * 0.15;
+let finalTotal = subtotal + vat;
+
+document.getElementById("out").innerHTML =
+"Total: R"+total+
+"<br>Discount: R"+discount.toFixed(2)+
+"<br>VAT: R"+vat.toFixed(2)+
+"<br><strong>Final: R"+finalTotal.toFixed(2)+"</strong>";
+}
+</script>
+
+</body>
+</html>

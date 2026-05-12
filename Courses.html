@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Courses</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body { font-family: Arial; margin:0; }
+
+header {
+    background: green;
+    color:white;
+    display:flex;
+    align-items:center;
+    padding:10px;
+}
+
+.logo { width:100px; margin-right:10px; }
+
+nav {
+    background: orange;
+    padding:10px;
+    text-align:center;
+}
+
+nav a {
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+.container { padding:20px; }
+
+/* Cards */
+.card {
+    background:#f5f5f5;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+}
+
+button {
+    background: orange;
+    color: white;
+    padding: 10px;
+    border: none;
+    margin-top:10px;
+}
+
+/* Page system */
+.page { display:none; }
+.active { display:block; }
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" class="logo">
+<h1>Empowering the Nation</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="#" onclick="showPage('list')">Courses</a>
+<a href="calculator.html">Calculator</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- ================= COURSE LIST ================= -->
+<div id="list" class="page active">
+
+<h2>Six-Month Courses</h2>
+
+<div class="card">
+<h3>First Aid</h3>
+<p>Duration: 12 Weeks</p>
+<p>Fee: R1500</p>
+<button onclick="showPage('firstaid')">Details</button>
+</div>
+
+<div class="card">
+<h3>Sewing</h3>
+<p>Duration: 12 Weeks</p>
+<p>Fee: R1500</p>
+<button onclick="showPage('sewing')">Details</button>
+</div>
+
+<div class="card">
+<h3>Landscaping</h3>
+<p>Duration: 12 Weeks</p>
+<p>Fee: R1500</p>
+<button onclick="showPage('landscaping')">Details</button>
+</div>
+
+<div class="card">
+<h3>Life Skills</h3>
+<p>Duration: 12 Weeks</p>
+<p>Fee: R1500</p>
+<button onclick="showPage('lifeskills')">Details</button>
+</div>
+
+<h2>Six-Week Courses</h2>
+
+<div class="card">
+<h3>Child Minding</h3>
+<p>Fee: R750</p>
+<button onclick="showPage('childminding')">Details</button>
+</div>
+
+<div class="card">
+<h3>Cooking</h3>
+<p>Fee: R750</p>
+<button onclick="showPage('cooking')">Details</button>
+</div>
+
+<div class="card">
+<h3>Garden Maintenance</h3>
+<p>Fee: R750</p>
+<button onclick="showPage('garden')">Details</button>
+</div>
+
+</div>
+
+<!-- ================= FIRST AID ================= -->
+<div id="firstaid" class="page">
+<h2>First Aid</h2>
+<p><strong>Duration:</strong> 12 Weeks</p>
+<p><strong>Fee:</strong> R1500</p>
+<p>Provide first aid awareness and basic life support.</p>
+<ul>
+<li>Wounds and bleeding</li>
+<li>Burns and fractures</li>
+<li>CPR</li>
+<li>Emergency care</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+<!-- ================= SEWING ================= -->
+<div id="sewing" class="page">
+<h2>Sewing</h2>
+<p><strong>Duration:</strong> 12 Weeks</p>
+<p><strong>Fee:</strong> R1500</p>
+<p>Provide alterations and garment tailoring.</p>
+<ul>
+<li>Stitches</li>
+<li>Threading machine</li>
+<li>Zips and seams</li>
+<li>Garment design</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+<!-- ================= LANDSCAPING ================= -->
+<div id="landscaping" class="page">
+<h2>Landscaping</h2>
+<p><strong>Duration:</strong> 12 Weeks</p>
+<p><strong>Fee:</strong> R1500</p>
+<ul>
+<li>Plants and trees</li>
+<li>Garden structures</li>
+<li>Design principles</li>
+<li>Layout</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+<!-- ================= LIFE SKILLS ================= -->
+<div id="lifeskills" class="page">
+<h2>Life Skills</h2>
+<p><strong>Duration:</strong> 12 Weeks</p>
+<p><strong>Fee:</strong> R1500</p>
+<ul>
+<li>Banking</li>
+<li>Literacy</li>
+<li>Numeracy</li>
+<li>Labour law</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+<!-- ================= CHILD MINDING ================= -->
+<div id="childminding" class="page">
+<h2>Child Minding</h2>
+<p><strong>Fee:</strong> R750</p>
+<ul>
+<li>Baby care</li>
+<li>Toddler needs</li>
+<li>Educational toys</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+<!-- ================= COOKING ================= -->
+<div id="cooking" class="page">
+<h2>Cooking</h2>
+<p><strong>Fee:</strong> R750</p>
+<ul>
+<li>Nutrition</li>
+<li>Meal planning</li>
+<li>Cooking meals</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+<!-- ================= GARDEN ================= -->
+<div id="garden" class="page">
+<h2>Garden Maintenance</h2>
+<p><strong>Fee:</strong> R750</p>
+<ul>
+<li>Watering</li>
+<li>Pruning</li>
+<li>Planting</li>
+</ul>
+<button onclick="showPage('list')">Back</button>
+</div>
+
+</div>
+
+<script>
+function showPage(id){
+    let pages = document.querySelectorAll(".page");
+    pages.forEach(p => p.classList.remove("active"));
+
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
